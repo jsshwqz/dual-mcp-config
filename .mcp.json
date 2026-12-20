@@ -3,7 +3,13 @@
     "cua-hub": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "cua-hub", "serve", "--tools", "super"]
+      "args": [
+        "-y",
+        "cua-hub",
+        "serve",
+        "--tools",
+        "all"
+      ]
     },
     "a7s": {
       "type": "http",
