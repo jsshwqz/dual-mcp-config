@@ -8,7 +8,7 @@
         "cua-hub",
         "serve",
         "--tools",
-        "all"
+        "super"
       ]
     },
     "a7s": {
