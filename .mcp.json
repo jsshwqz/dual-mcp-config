@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cua-hub": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "cua-hub", "serve", "--tools", "super"]
+    },
+    "a7s": {
+      "type": "http",
+      "url": "https://a7s.ai/mcp"
+    }
+  }
+}
